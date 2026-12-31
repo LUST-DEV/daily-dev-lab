@@ -35,3 +35,12 @@ Depuis le dossier `scripts/` :
 ```bash
 python3 -m unittest test_text_stats.py test_slugify.py test_json_pretty.py
 ```
+
+## `env_report.py`
+
+Affiche les informations principales de l'environnement Python et du système, pratique pour diagnostiquer un script.
+
+```bash
+python3 scripts/env_report.py
+python3 scripts/env_report.py --one-line
+```
