@@ -44,3 +44,11 @@ Affiche les informations principales de l'environnement Python et du système, p
 python3 scripts/env_report.py
 python3 scripts/env_report.py --one-line
 ```
+
+## `csv_preview.py`
+
+Affiche l'en-tête et les premières lignes d'un fichier CSV sans dépendance externe.
+
+```bash
+python3 scripts/csv_preview.py data.csv --rows 10
+```
